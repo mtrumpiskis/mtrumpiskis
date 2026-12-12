@@ -10,4 +10,4 @@ I'm curious about different technologies and enjoy learning by building, asking 
 
 ### Let's connect 🤝
 
-[Find me on LinkedIn](www.linkedin.com/in/martynas-trumpiskis)
+[Find me on LinkedIn](https://www.linkedin.com/in/martynas-trumpiskis)
