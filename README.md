@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Martynas 👋
 
-<!--
-**mtrumpiskis/mtrumpiskis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="assets/banner-stylized.png" alt="Cartoon illustration of Martynas holding a laptop" width="100%">
 
-Here are some ideas to get you started:
+I'm a software developer who likes figuring things out and building useful software. I enjoy taking an idea, working through the details and turning it into something people can use.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I've worked on web applications, AI tools, integrations and automation, with experience across backend development, databases and user interfaces. I like understanding how the pieces fit together and finding ways to make things work better.
+
+I'm curious about different technologies and enjoy learning by building, asking questions and solving problems along the way.
+
+### Let's connect 🤝
+
+[Find me on LinkedIn](www.linkedin.com/in/martynas-trumpiskis)
